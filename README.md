@@ -1,2 +1,3 @@
-# nycu-domain
-NYCU.cc Domain Hosting
+# NYCU.cc Domain Hosting
+
+問題討論與Bug回報區
